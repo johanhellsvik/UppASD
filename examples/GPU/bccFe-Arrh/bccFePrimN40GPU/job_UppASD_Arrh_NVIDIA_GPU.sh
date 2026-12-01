@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH -A naiss2026-1-54-gpu # Set the allocation to be charged for this job
+#SBATCH -A naiss2026-3-953-gpu # Set the allocation to be charged for this job
 #SBATCH -J uppasd             # The name of the script is myjob
 #SBATCH -t 3-00:00:00         # 72 hours wall-clock time
 #SBATCH -p gpu                # The partition
