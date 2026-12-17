@@ -32,9 +32,9 @@ def walltime(rundir):
       return (end-start).total_seconds()
 
 # Number of simulation steps performed per hour of walltime on CPU and on GPU
-cpu_last=np.genfromtxt("../N80CPU1/autocorr.CuMn0000.out")[-1,0]
+cpu_last=np.genfromtxt("../N80t64CPU1/autocorr.CuMn0000.out")[-1,0]
 gpu_last=autocorr[-1,0]
-cpu_wall=walltime("../N80CPU1")
+cpu_wall=walltime("../N80t64CPU1")
 gpu_wall=walltime(".")
 cpu_hour=cpu_last/cpu_wall*3600
 gpu_hour=gpu_last/gpu_wall*3600
